@@ -1,6 +1,6 @@
 # RCPriceCheck
 
-[![Latest release](https://img.shields.io/github/v/release/IjonTichy1970/RCPriceCheck-Release?label=latest&sort=semver)](https://github.com/IjonTichy1970/RCPriceCheck-Release/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/IjonTichy1970/RCPriceCheck-Release?label=latest)](https://github.com/IjonTichy1970/RCPriceCheck-Release/releases/latest)
 [![Android 7.0+](https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white)](#installing-sideload)
 [![Downloads](https://img.shields.io/github/downloads/IjonTichy1970/RCPriceCheck-Release/total?label=downloads)](https://github.com/IjonTichy1970/RCPriceCheck-Release/releases)
 [![License: MIT](https://img.shields.io/github/license/IjonTichy1970/RCPriceCheck-Release)](LICENSE)
